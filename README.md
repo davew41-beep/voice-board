@@ -10,9 +10,14 @@ Ham, CB, podcast, streaming, or just a better microphone on Windows.
 
 Use the [Releases](../../releases/latest) page.
 
-- `VOICE_BOARD_Setup_1.0.exe` — Windows 10 and 11, 64-bit. Installs the program.
-- `VOICE BOARD 1.0.exe` — portable. No install; run it from any folder.
-- `VOICE_BOARD_WIN7_Setup_1.0.exe` — Windows 7, needs .NET Framework 4.8.
+- `VOICE_BOARD_1.0_Setup.zip` — Windows 10 and 11, 64-bit. Unzip it, then run
+  the setup file inside. The user manual is in the zip too.
+
+Windows 7 needs its own build, which needs .NET Framework 4.8. Ask on the
+support link below and it is sent.
+
+Windows may show a blue “Windows protected your PC” note, because the setup is
+not signed with a paid certificate. Click **More info**, then **Run anyway**.
 
 The board needs a sound device. For radio work it pairs with a USB sound card or
 the VB-CABLE virtual cable.

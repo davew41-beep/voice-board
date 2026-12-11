@@ -5,11 +5,15 @@ run out. Three bands timed right, 2.6 kHz lifted where the voice carries, every
 control on one screen. Ham, CB, podcast, streaming, or a better microphone on
 Windows.
 
-**Files**
+**File**
 
-- `VOICE_BOARD_Setup_1.0.exe` — Windows 10 and 11, 64-bit.
-- `VOICE BOARD 1.0.exe` — portable, no install.
-- `VOICE_BOARD_WIN7_Setup_1.0.exe` — Windows 7, needs .NET Framework 4.8.
+- `VOICE_BOARD_1.0_Setup.zip` — Windows 10 and 11, 64-bit. Unzip it, then run
+  the setup inside. The user manual is in the zip.
+
+Windows may show “Windows protected your PC”, because the setup is not signed
+with a paid certificate. Click **More info**, then **Run anyway**.
+
+Windows 7 needs a separate build. Ask on the support link at dwhitepix.com.
 
 **What is new in this build**
 
