@@ -1,10 +1,32 @@
 # VOICE BOARD 1.0
 
+<p align="center">
+  <img src="images/logo.jpg" alt="VOICE BOARD" width="200">
+</p>
+
 A voice board for Windows. It rebuilds the sound of the old BBE 362 tone box in
 software, now that the patents have run out. Three bands timed right, 2.6 kHz
 lifted where the voice carries, every control on one screen.
 
 Ham, CB, podcast, streaming, or just a better microphone on Windows.
+
+## What it looks like
+
+<p align="center">
+  <img src="images/board.png" alt="The board" width="100%">
+</p>
+
+The voice EQ, where most of the sound is made:
+
+<p align="center">
+  <img src="images/eq.png" alt="Voice EQ" width="100%">
+</p>
+
+The five-band compressor, on its own tab:
+
+<p align="center">
+  <img src="images/compressor.png" alt="Compressor" width="100%">
+</p>
 
 ## Download
 
