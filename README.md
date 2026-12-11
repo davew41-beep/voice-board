@@ -1,0 +1,41 @@
+# VOICE BOARD 1.0
+
+A voice board for Windows. It rebuilds the sound of the old BBE 362 tone box in
+software, now that the patents have run out. Three bands timed right, 2.6 kHz
+lifted where the voice carries, every control on one screen.
+
+Ham, CB, podcast, streaming, or just a better microphone on Windows.
+
+## Download
+
+Use the [Releases](../../releases/latest) page.
+
+- `VOICE_BOARD_Setup_1.0.exe` — Windows 10 and 11, 64-bit. Installs the program.
+- `VOICE BOARD 1.0.exe` — portable. No install; run it from any folder.
+- `VOICE_BOARD_WIN7_Setup_1.0.exe` — Windows 7, needs .NET Framework 4.8.
+
+The board needs a sound device. For radio work it pairs with a USB sound card or
+the VB-CABLE virtual cable.
+
+## Presets
+
+The board holds factory presets and your own. Change anything and the preset name
+gets an asterisk, and `UPDATE PRESET` turns red. The first two times, a tip shows
+you what the two buttons at the bottom do:
+
+- `UPDATE PRESET` saves over the preset you are using.
+- `CREATE NEW` makes a second preset and keeps the old one.
+
+It asks once per tuning session, then leaves you alone. If you try to load
+another preset or close the board with changes not saved, it asks once more so
+nothing gets lost.
+
+## Price
+
+Free to use. It is donationware: if it helps you, you can send a little.
+
+Venmo: [@Davew41](https://account.venmo.com/u/Davew41)
+
+## Support
+
+[dwhitepix.com](https://dwhitepix.com)
