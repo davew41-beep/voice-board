@@ -10,8 +10,8 @@ Ham, CB, podcast, streaming, or just a better microphone on Windows.
 
 Use the [Releases](../../releases/latest) page.
 
-- `VOICE_BOARD_1.0_Setup.zip` — Windows 10 and 11, 64-bit. Unzip it, then run
-  the setup file inside. The user manual is in the zip too.
+- `VOICE_BOARD_Setup_1.0.zip` — Windows 10 and 11, 64-bit. Unzip it, then run
+  the setup inside. The manual opens from the program's **Help** menu.
 
 Windows 7 needs its own build, which needs .NET Framework 4.8. Ask on the
 support link below and it is sent.

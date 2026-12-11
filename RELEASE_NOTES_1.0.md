@@ -8,7 +8,7 @@ Windows.
 **File**
 
 - `VOICE_BOARD_1.0_Setup.zip` — Windows 10 and 11, 64-bit. Unzip it, then run
-  the setup inside. The user manual is in the zip.
+  the setup inside. The manual opens from the program's **Help** menu.
 
 Windows may show “Windows protected your PC”, because the setup is not signed
 with a paid certificate. Click **More info**, then **Run anyway**.
