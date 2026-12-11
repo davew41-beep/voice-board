@@ -35,6 +35,12 @@ It asks once per tuning session, then leaves you alone. If you try to load
 another preset or close the board with changes not saved, it asks once more so
 nothing gets lost.
 
+## Updates
+
+Click **HELP**, then **CHECK FOR UPDATES**. It opens this page in your browser.
+The page always shows the newest build and its notes. The program never checks by
+itself, and never installs anything.
+
 ## Price
 
 Free to use. It is donationware: if it helps you, you can send a little.

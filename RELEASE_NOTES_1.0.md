@@ -25,4 +25,9 @@ Windows 7 needs a separate build. Ask on the support link at dwhitepix.com.
 - Click a preset that is already loaded to load it again.
 - It asks once more before you lose changes by loading another preset or closing.
 
+**Updates**
+
+- HELP now has **CHECK FOR UPDATES**. It opens this release page in your browser.
+  The program never checks by itself, and never installs anything.
+
 Free to use. It is donationware: Venmo [@Davew41](https://account.venmo.com/u/Davew41).
