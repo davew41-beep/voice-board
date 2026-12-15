@@ -12,7 +12,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?logo=windows&logoColor=white" alt="Windows 10 and 11">
   <img src="https://img.shields.io/badge/price-free%20%C2%B7%20donationware-2ea44f" alt="Free and donationware">
-  <img src="https://img.shields.io/badge/version-1.0-8a8f98" alt="Version 1.0">
+  <img src="https://img.shields.io/badge/version-1.5.3-8a8f98" alt="Version 1.5.3">
 </p>
 
 ---
@@ -95,7 +95,7 @@ do. After that it stays quiet, and only asks before you would lose changes.
 
 ## Download
 
-Go to [Releases](../../releases/latest) and take **`VOICE_BOARD_Setup_1.5.2.zip`**.
+Go to [Releases](../../releases/latest) and take **`VOICE_BOARD_Setup_1.5.3.zip`**.
 
 1. Unzip it.
 2. Run the setup inside.

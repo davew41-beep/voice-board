@@ -1,5 +1,31 @@
 # Changelog
 
+## 1.5.3 — 15 December 2026
+
+**BBE 362 and the letter S**
+
+- The high band now follows the servo in US patent 4,638,258, Fig. 9. It
+  compares the high band with the mid band and turns the high band down when an
+  S is too strong for the voice. `PROCESS` is the lift into that servo: 0 % is
+  no lift, 100 % is up to +12 dB. The old fixed BBE boosts are gone on the BBE
+  362 styles. The rumble corner is the preset's `RUMBLE` value.
+- The `POLISH` slider is removed from page 1. The BBE 362 stage runs at one
+  fixed strength. `AUX POLISH` on page 7 is unchanged.
+
+**Gains**
+
+- `PRE-GAIN` is 0 to +10 dB on page 2, and its tick and slider are remembered
+  on the next start.
+- `POST-GAIN` is new on page 2: a lift after the five-band voice compressor,
+  0 to +10 dB, voice only. Its tick and slider are remembered too.
+- While `ORIGINAL BBE SOUND` is ticked on page 1, `PRE-GAIN` and `POST-GAIN`
+  are greyed and out of the path, like `VOICE COMPRESSOR` and `VOICE EQ`.
+  Untick the box to use pages 2 and 3.
+
+**Presets**
+
+- A saved preset keeps `POST-GAIN`.
+
 ## 1.5.2 — 14 December 2026
 
 **New preset**
