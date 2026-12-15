@@ -1,5 +1,37 @@
 # Changelog
 
+## 1.5.2 — 14 December 2026
+
+**New preset**
+
+- `SMOOTH` is a new factory preset, the seventh. It is `CLEAN LOUD POP HIT` with
+  HIGH +4, LOW 0, POLISH 50 % and RUMBLE 170. It keeps the S down and the low
+  thump low. Measured on the owner's takes: 4.9 hiss bursts a minute against 23
+  on `CLEAN LOUD POP HIT`, and 37 low bursts a minute against 62.
+
+**Devices**
+
+- The four device boxes are remembered. INPUT - MIC, MEDIA - INPUT 2, MONITOR
+  and LIVE ROUTE come back as you left them, so the microphone is picked once.
+- Fixed: at start-up the boxes were filled with the default microphone, and that
+  default was written over the saved picks before they were read. The saved
+  microphone was lost on every start.
+
+## 1.5.1 — 12 December 2026
+
+**Screen readers**
+
+- Every control says its own name and value on all seven pages. The band knobs
+  are named one by one, and the arrow keys, PAGE UP/DOWN, HOME and END move and
+  speak each step.
+- CTRL + 1 to CTRL + 7 jump to a page and put the keyboard inside it.
+
+**Sound**
+
+- Every factory preset loads with PROCESS at 100 %, so the BBE is in the path.
+- PROCESS no longer adds air: its 5 kHz shelf stops at +1.5 dB.
+- NOISE GATE buttons: NORMAL, SHACK, MAX BLOWER.
+
 ## 1.0 — 11 December 2026
 
 First public release.
