@@ -95,7 +95,7 @@ do. After that it stays quiet, and only asks before you would lose changes.
 
 ## Download
 
-Go to [Releases](../../releases/latest) and take **`VOICE_BOARD_Setup_1.0.zip`**.
+Go to [Releases](../../releases/latest) and take **`VOICE_BOARD_Setup_1.5.1.zip`**.
 
 1. Unzip it.
 2. Run the setup inside.
