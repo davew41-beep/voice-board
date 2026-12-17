@@ -12,7 +12,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?logo=windows&logoColor=white" alt="Windows 10 and 11">
   <img src="https://img.shields.io/badge/price-free%20%C2%B7%20donationware-2ea44f" alt="Free and donationware">
-  <img src="https://img.shields.io/badge/version-1.5.3-8a8f98" alt="Version 1.5.3">
+  <img src="https://img.shields.io/badge/version-1.5.4-8a8f98" alt="Version 1.5.4">
 </p>
 
 ---
@@ -32,7 +32,11 @@ a recorder sees a better microphone.
 - **Media duck** — music or a game drops when you talk, and comes back after.
 - **Caller page** — a phone patch on input 3, and the caller never hears himself.
 - **Scope, live meter and record**, all on the same screen.
-- **Presets** that save every page, with factory sounds to start from.
+- **Presets** that save every page, with factory sounds to start from. The board
+  opens with the preset you used last.
+- **Auto start** — click `AUTO START` next to `START` once. Next time the board
+  opens it loads your last preset, your devices and Route to VB-Cable, then
+  starts by itself.
 
 Nothing is hidden behind an "enhance" button. Every stage is a named amount you
 can see and set.
@@ -95,7 +99,7 @@ do. After that it stays quiet, and only asks before you would lose changes.
 
 ## Download
 
-Go to [Releases](../../releases/latest) and take **`VOICE_BOARD_Setup_1.5.3.zip`**.
+Go to [Releases](../../releases/latest) and take **`VOICE_BOARD_Setup_1.5.4.zip`**.
 
 1. Unzip it.
 2. Run the setup inside.

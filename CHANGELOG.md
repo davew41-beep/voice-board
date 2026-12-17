@@ -1,5 +1,28 @@
 # Changelog
 
+## 1.5.4 — 17 December 2026
+
+**Opens ready to go**
+
+- The board opens with the preset you used last. The name is kept in
+  `%APPDATA%\VOICE BOARD\last_preset.txt`. If that preset is gone, it opens
+  as before: the DJI preset for a DJI microphone, otherwise the first preset.
+- `Route to VB-Cable` is ticked every time the board opens. You can still
+  clear it during a session.
+
+**Auto start**
+
+- New button `AUTO START` next to `START`. Click it once: it turns gold and
+  reads `AUTO START ON`, and the line under it says `RESTART PROGRAM TO TAKE
+  EFFECT`.
+- Next time the board opens it loads your last preset, your remembered
+  devices and Route to VB-Cable, then starts by itself, the same as clicking
+  `START`.
+- `Record to WAV` does not start by itself, because it needs a file name.
+- If the mic or the output is missing, no error box opens. The status line
+  says so and the board waits for a click on `START`.
+- The tick is kept in `%APPDATA%\DWTools\VoiceBoard\autostart.txt`.
+
 ## 1.5.3 — 15 December 2026
 
 **BBE 362 and the letter S**
