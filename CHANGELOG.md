@@ -1,5 +1,25 @@
 # Changelog
 
+## 1.5.5 — 17 December 2026
+
+**Auto save on close**
+
+- Every control is saved when the board closes, and put back on the next
+  start exactly as it was left. `UPDATE PRESET` and `CREATE NEW` still save
+  a preset.
+- It covers the `5K LIMITER` tick, every slider and tick on all seven pages,
+  and the sound-file row: the `LIMIT` tick, the `LEVEL` slider and
+  `INTO SEND`.
+- The settings are kept in `presets\last_state.json`, in the program's own
+  folder beside the saved presets. Nothing is kept in a temp folder. If the
+  folder is read-only, the presets folder falls back to
+  `%APPDATA%\VOICE BOARD\presets`.
+- The preset name stays in the box. The line reads `CHANGED *` when the board
+  differs from the saved preset.
+- Closing the board no longer asks about saving changes. Picking another
+  preset while the board has changes still asks first.
+- The BBE 362 sound, the tone chain and the factory presets are not changed.
+
 ## 1.5.4 — 17 December 2026
 
 **Opens ready to go**

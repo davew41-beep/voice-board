@@ -12,7 +12,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?logo=windows&logoColor=white" alt="Windows 10 and 11">
   <img src="https://img.shields.io/badge/price-free%20%C2%B7%20donationware-2ea44f" alt="Free and donationware">
-  <img src="https://img.shields.io/badge/version-1.5.4-8a8f98" alt="Version 1.5.4">
+  <img src="https://img.shields.io/badge/version-1.5.5-8a8f98" alt="Version 1.5.5">
 </p>
 
 ---
@@ -37,6 +37,9 @@ a recorder sees a better microphone.
 - **Auto start** — click `AUTO START` next to `START` once. Next time the board
   opens it loads your last preset, your devices and Route to VB-Cable, then
   starts by itself.
+- **Auto save on close** — every control, every tick and the sound-file row
+  (`LIMIT`, `LEVEL`, `INTO SEND`) is kept in `presets\last_state.json` beside
+  the program and comes back on the next start.
 
 Nothing is hidden behind an "enhance" button. Every stage is a named amount you
 can see and set.
@@ -93,13 +96,14 @@ asterisk, and `UPDATE PRESET` turns red.
 - `CREATE NEW` keeps the old preset and makes a second one.
 
 The first two times you change something, a tip tells you what those two buttons
-do. After that it stays quiet, and only asks before you would lose changes.
+do. After that it stays quiet. Closing the board saves every control by itself;
+it only asks before you load another preset with changes.
 
 ---
 
 ## Download
 
-Go to [Releases](../../releases/latest) and take **`VOICE_BOARD_Setup_1.5.4.zip`**.
+Go to [Releases](../../releases/latest) and take **`VOICE_BOARD_Setup_1.5.5.zip`**.
 
 1. Unzip it.
 2. Run the setup inside.
