@@ -1,5 +1,44 @@
 # Changelog
 
+## 1.5.6 — 17 December 2026
+
+**Merry Christmas and happy holidays**
+
+- Thank you for using VOICE BOARD. This board is free. The work is not.
+  Time and tokens and coffee are not free. If the board helps you on the
+  air, a donation is much appreciated. The PLEASE DONATE box on the first
+  screen shows where to send it.
+- New holiday splash picture. The program icon and the shortcuts are
+  unchanged.
+
+**Audio**
+
+- ECHOLINK keeps its +5.5 dB preset trim. Nothing was lowered.
+- The output ceiling now runs again after the `5K LIMITER`, so the 5K filter
+  can no longer push peaks over the top. 0 clips at 0 dBFS input. The BBE
+  sound and the loudness stay the same. The other six factory presets are
+  unchanged.
+- Page-one BBE: low-band VCA from US patent 5,736,897, Fig. 5. 2:1, up to
+  5 dB. The voice stays as loud as before.
+- Page-one BBE: high-band S servo from US patent 4,638,258, Fig. 9.
+  `PROCESS` is the lift into the servo. `POLISH` is gone from page 1.
+- `PRE-GAIN` is 0 to +10 dB. New `POST-GAIN` on page 2, 0 to +10 dB, voice
+  only. Both are locked while `ORIGINAL BBE SOUND` is ticked.
+- `SMOOTH` preset added, the seventh factory preset.
+- Simple steps for turning hot audio down, in README and the manual.
+
+**All tabs**
+
+- Every slider and tick box on all seven tabs marks the preset `CHANGED *`,
+  lights `UPDATE PRESET` in red, and adds the move to `HISTORY`. `RESET`
+  buttons and the `NOISE GATE` buttons count too.
+- Every tick box has its own screen reader name.
+- Auto save on close: every control is kept in `presets\last_state.json`
+  beside the program and comes back on the next start.
+- Opens with the last preset, `Route to VB-Cable` ticked, `AUTO START`
+  button, and the four devices remembered.
+- `HISTORY` and `RECALL` for the last 20 moves on any tab.
+
 ## 1.5.5 — 17 December 2026
 
 **Auto save on close**

@@ -12,7 +12,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?logo=windows&logoColor=white" alt="Windows 10 and 11">
   <img src="https://img.shields.io/badge/price-free%20%C2%B7%20donationware-2ea44f" alt="Free and donationware">
-  <img src="https://img.shields.io/badge/version-1.5.5-8a8f98" alt="Version 1.5.5">
+  <img src="https://img.shields.io/badge/version-1.5.6-8a8f98" alt="Version 1.5.6">
 </p>
 
 ---
@@ -103,7 +103,7 @@ it only asks before you load another preset with changes.
 
 ## Download
 
-Go to [Releases](../../releases/latest) and take **`VOICE_BOARD_Setup_1.5.5.zip`**.
+Go to [Releases](../../releases/latest) and take **`VOICE_BOARD_Setup_1.5.6.zip`**.
 
 1. Unzip it.
 2. Run the setup inside.
