@@ -1,5 +1,39 @@
 # Changelog
 
+## 1.5.7 — 18 December 2026
+
+**New auto help: the board tells you what to do**
+
+- If START fails, or a device change stops the board, a box opens with the
+  Windows error code, plain words and the fix steps. The status line says
+  `STOPPED` and why. The box has `COPY` and `SAVE NOTE`, and
+  `OPEN MICROPHONE SETTINGS` for access denied. All fixes live in one text
+  file inside the program. No internet is needed.
+- `HELP > SUPPORT` has a `TYPE HERE` box. Type `888` and the list shows the
+  `0x8889` fixes at once. Type the full code (`0x80070005`) and that fix
+  shows. Type words like `echo`, `no sound` or `access denied` and it jumps
+  to that fix. Press Ctrl+V with a screenshot and the board reads the error
+  code in the picture and jumps to that fix. `CLEAR` shows all fixes again.
+- The board knows if it runs on Windows 10 or Windows 11 and shows only that
+  version's steps and settings paths.
+- Plug or unplug a device while the board is running: the device lists follow
+  the PC. A new mic appears by itself, with no popup and no auto-switch. Pull
+  the mic out and the board keeps running, the meters fall to zero, and the
+  status line names the mic. Plug the same mic back in and the board opens it
+  by itself and says `MIC BACK`. `MONITOR` and `LIVE ROUTE` get their own
+  messages. A refused device opens the fix box; if it is unplugged, the board
+  goes back to the last mic that worked. If nothing can play, the board stops
+  and says why, with the fix steps. Sleep and wake re-check the devices.
+- `HELP` has `HOW TO HOOK IT UP (PDF)` and `SUPPORT`. The old
+  `CHECK FOR UPDATES` item is gone; the `UPDATE` button does that job.
+- The hook-up guide is a PDF inside the program and beside the manual.
+- A two-channel microphone now gets the voice chain on both channels when
+  both channels carry the same voice.
+- No temp log files. Old temp files, old guide copies and old test folders
+  are removed.
+- `AUTO START`, the `UPDATE` button, the presets, BBE, POLISH and PROCESS are
+  not changed. The loudness and every preset sound the same as in 1.5.6.
+
 ## 1.5.6 — 17 December 2026
 
 **Merry Christmas and happy holidays**
