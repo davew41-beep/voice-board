@@ -1,5 +1,132 @@
 # Changelog
 
+## 1.5.8 — 18 December 2026
+
+**F8 start/stop, A/B compare, share presets, WHAT CHANGED, less memory**
+
+This is the full list of what is new in 1.5.8, the features carried from
+1.5.7, and a plain tour of the board. No internet is needed.
+
+### New in 1.5.8
+
+#### 1. Start and stop with F8, in any program
+
+Press **F8** to start the board. Press **F8** again to stop it. F8 works in
+any program, also while OBS, your logging program or your browser is in
+front. The gold label under START says `PRESS F8 TO START / STOP`. If another
+program already uses F8, the label says so; START still works.
+
+- No tone is played: the board makes no sound of its own on start or stop.
+  A beep plays on the Windows default device and can leak into CABLE Input.
+- Windows Narrator reads the new status line on START and STOP.
+- F8 is fixed. There is no START KEY box and no key picker.
+- F4 is only for A/B. It does not start or stop the board.
+
+#### 2. A/B compare with F4
+
+A is the preset as it was loaded. B is your change.
+
+1. Pick a preset. That sound is A.
+2. Change a slider or tick a box. That new sound is B.
+3. Press **F4**, or click the `A/B (F4)` button at the bottom beside HISTORY.
+   You hear A again. The footer says `SHOWING A`.
+4. Press F4 again. You hear B, your change. The footer says `SHOWING B`.
+
+- A change made on A stays on A. A change made on B stays on B.
+- Picking another preset or saving starts again from A.
+- Narrator reads `SHOWING A` and `SHOWING B`.
+- Alt+F4 still closes the board. The board keeps running while you switch.
+
+#### 3. Share presets — EXPORT and INSTALL
+
+Two small buttons sit above the VOICE PRESET box.
+
+- `EXPORT` saves the sound in the box to a small `.vbpreset` file. Send that
+  file by email, chat or USB. The preset stays on your PC. If you changed the
+  sound and did not save it, the board asks first.
+- `INSTALL` picks a `.vbpreset` file from another person. The preset joins the
+  VOICE PRESET list with a star, and the board picks it.
+- Same name: the board asks. YES replaces a user preset. NO keeps both and
+  adds `(shared)` to the new name. A factory preset is never replaced.
+- The file is small text, settings only, no audio and no internet.
+- Steps are in `HELP > QUICK HELP` and the USER MANUAL.
+
+#### 4. HELP > WHAT CHANGED
+
+The HELP window has five tabs: QUICK HELP, WHAT CHANGED, SUPPORT, MANUAL,
+PICTURES. The new WHAT CHANGED tab shows the release notes of this build,
+inside the exe, with no internet.
+
+#### 5. Less memory
+
+The board hands memory it no longer uses back to Windows: a few seconds after
+it opens and is quiet, when you minimize it, and when the HELP window closes.
+On the owner's PC the working set went from about 265 MB at idle to almost
+nothing after the trim. The sound, the audio path and every setting are not
+touched. Windows may load a page back from disk the first time you switch to
+a hidden tab.
+
+#### 6. Temp files cleared on close
+
+The board clears its temp files at start and when it closes: the guide copy,
+a SUPPORT screenshot copy, the old VB-CABLE driver unpack folder and old
+unpack caches. It writes no log files in the temp folder. Your saved presets
+are not touched.
+
+#### 7. Bottom row space fix for the BBE note
+
+The ORIGINAL BBE SOUND note is 2 lines now, so the bottom row fits the board
+again. The BBE sound is not changed.
+
+### Features carried from 1.5.7
+
+- **New auto help.** If START fails or a device change stops the board, a box
+  opens with the Windows error code, plain words and the fix steps. COPY and
+  SAVE NOTE send the facts to Dave or John; OPEN MICROPHONE SETTINGS shows
+  for access denied. The board shows only the steps for Windows 10 or
+  Windows 11, whichever it runs on. All fixes live in one text file inside
+  the program. The only silent stop is you pressing STOP.
+- **HELP > SUPPORT.** A `TYPE HERE` box finds a fix fast: type `888` to see
+  the 0x8889 fixes, a full code such as `0x80070005`, or words like `echo`,
+  `no sound` or `access denied`. Press Ctrl+V with a screenshot and the board
+  reads the code in the picture and jumps to that fix, with no internet.
+  `CLEAR` shows all fixes again.
+- **Plug or unplug a device while the board runs.** A new mic appears by
+  itself with no popup. Pull the mic out and the board keeps running and
+  names the mic. Plug it back and it opens by itself and says `MIC BACK`.
+  MONITOR and LIVE ROUTE get their own messages. Sleep and wake re-check the
+  devices.
+- **The hook-up guide is a PDF inside the board.** HELP > HOW TO HOOK IT UP
+  (PDF) opens it. It shows how to join the PC and the iBox to a CB or ham
+  radio, with pictures of every socket and cable.
+- **Two-channel microphones get the full voice chain.** When both channels
+  carry the same voice, both run the voice chain. Music or a phone patch on
+  channel 2 stays on the media path. STEREO MIC still forces stereo routing.
+
+### What the board does — a short tour
+
+- **The voice chain:** ORIGINAL BBE SOUND (the old BBE 362, in software),
+  VOICE EQ (LOW 200 Hz, BODY 1 kHz, MID 2.5 kHz, HIGH 8 kHz),
+  VOICE COMPRESSOR with a gate in front, LIMITER and 5K LIMITER, DE-ESSER on
+  6.5 kHz, PRE-GAIN and POST-GAIN (0 to +10 dB each), POLISH and PROCESS.
+- **Page 2:** MEDIA - INPUT 2 with MEDIA DUCK. Music or a game drops when you
+  talk and comes back after. MIX keeps two mics on the media path.
+- **Caller page:** a phone patch on input 3. The caller never hears himself.
+- **LIVE ROUTE:** send the voice to headphones, a WAV file, or a virtual
+  cable such as VB-CABLE, so Discord, OBS, Zoom or a recorder sees a better
+  microphone. VB-CABLE installs from the board with one button.
+- **Scope, live meter and record** are on the same screen.
+- **Presets** save every page, with factory sounds to start from. The board
+  opens with the preset you used last.
+- **AUTO START:** click it once; next time the board loads your last preset,
+  your devices and Route to VB-CABLE, and starts by itself.
+- **Auto save on close:** every control, tick and the sound-file row is kept
+  in `presets\last_state.json` beside the program.
+- **No internet, no AI, no API** in the sound path. No popup or nag.
+
+`AUTO START`, the `UPDATE` button, the presets, BBE and the sound are not
+changed. The loudness and every preset sound the same as in 1.5.7.
+
 ## 1.5.7 — 18 December 2026
 
 **New auto help: the board tells you what to do**
