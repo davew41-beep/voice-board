@@ -139,8 +139,6 @@ Click **UPDATE** at the top of the board, beside HELP. It asks GitHub whether a
 newer build is out. The board also asks once at start, quietly. It never
 installs anything. If you say Yes, it opens the download page in your browser.
 
-The full list of changes is in [CHANGELOG.md](CHANGELOG.md).
-
 ---
 
 ## Free, and donationware

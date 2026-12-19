@@ -462,8 +462,8 @@ that level back.
 **The 5K limiter (page 1)**
 
 Ticked: an 8th-order Butterworth low-pass at 5 kHz sits at the
-very end, after the output fader and ceiling. Its four second-
-order sections give 48 dB per octave, so a 10 kHz tone is 48 dB
+very end, after the output fader and ceiling. Its four second-order
+sections give 48 dB per octave, so a 10 kHz tone is 48 dB
 down. A final soft ceiling at 0.97 follows the filter, so filter
 ringing can never push a peak over the top.
 
