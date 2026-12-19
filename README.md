@@ -12,7 +12,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?logo=windows&logoColor=white" alt="Windows 10 and 11">
   <img src="https://img.shields.io/badge/price-free%20%C2%B7%20donationware-2ea44f" alt="Free and donationware">
-  <img src="https://img.shields.io/badge/version-1.5.8-8a8f98" alt="Version 1.5.8">
+  <img src="https://img.shields.io/badge/version-1.6-8a8f98" alt="Version 1.6">
 </p>
 
 ---
@@ -23,8 +23,10 @@ You speak. The board works on the voice while you speak, and sends it where you
 want it: your headphones, a WAV file, or a virtual cable so Discord, OBS, Zoom or
 a recorder sees a better microphone.
 
-- **The BBE 362 sound, in software.** Three bands, put back together with their
-  timing altered, the way the old hardware did it. The patents have run out.
+- **The whole BBE 362 processor, rebuilt as one stage.** Written from the
+  expired patent descriptions. Three bands split at 183 Hz and 1.3 kHz, timed
+  back in line, with a high-band servo and a fast S guard. No compressor,
+  limiter, de-esser or expander hides inside it.
 - **4-band voice EQ** — LOW 200 Hz, BODY 1 kHz, MID 2.5 kHz, HIGH 8 kHz.
 - **5-band compressor and limiter**, with a gate that sits before the compressor,
   where it can still tell a quiet syllable from room noise.
@@ -68,22 +70,28 @@ The five-band compressor, on its own tab:
 
 ## Why it sounds different
 
-BBE is a timing processor, not an equaliser. The voice is split into three bands
-and put back together with the timing changed:
+BBE is a timing and level processor, not an equaliser. The 1.6 stage follows the
+public descriptions of the expired BBE patents. It splits the voice into three
+bands and puts them back in time:
 
 | band | range | timing |
 |---|---|---|
-| LOW | 30–200 Hz | delayed about **2.5 ms** |
-| MID | 200–2500 Hz | delayed about **0.5 ms** |
-| HIGH | 2500 Hz and up | **not delayed** — it is the reference |
+| LOW | 20–183 Hz | held back about **2.5 ms** |
+| MID | 183 Hz–1.3 kHz | held back about **0.5 ms** |
+| HIGH | 1.3–20 kHz | **no delay** — it is the reference |
 
-So the body of the voice arrives a moment after the top. The leading edge of a
-consonant stops smearing into the vowel, and the ear hears clarity, not more
-treble. On top of that, articulation is lifted at **2.6 kHz**, the octave that
-carries most of speech intelligibility.
+The three bands add back flat to about ±0.2 dB from 20 Hz to 20 kHz. The
+high-band servo listens to 5–10 kHz against the mid band and moves the top from
+**+8 dB to −4 dB**. In a pause it returns to 0 dB, so it does not lift hiss. A
+fast S guard listens to 4.5–9 kHz and catches the front of a hard S.
 
-The whole chain, the frequencies and the measurements are written down in the
-Help window inside the program, so you can see what each control is doing.
+`PROCESS` sets the strength. At 0 % the bands stay split and aligned, and the
+servo correction and lift are off. At 100 % the full curve runs, with gated
+drive and make-up that close in a pause. There is no compressor, limiter,
+de-esser, expander or second aligner inside the stage.
+
+The full BBE 362 story is in [CHANGELOG.md](CHANGELOG.md). The Help window
+carries the notes inside the program too.
 
 ---
 
@@ -103,7 +111,7 @@ it only asks before you load another preset with changes.
 
 ## Download
 
-Go to [Releases](../../releases/latest) and take **`VOICE_BOARD_Setup_1.5.8.zip`**.
+Go to [Releases](../../releases/latest) and take **`VOICE_BOARD_Setup_1.6.zip`**.
 
 1. Unzip it.
 2. Run the setup inside.
@@ -127,8 +135,11 @@ is free.
 
 ## Updates
 
-Click **HELP**, then **CHECK FOR UPDATES**. It opens this page in your browser.
-The program never checks by itself, and never installs anything.
+Click **UPDATE** at the top of the board, beside HELP. It asks GitHub whether a
+newer build is out. The board also asks once at start, quietly. It never
+installs anything. If you say Yes, it opens the download page in your browser.
+
+The full list of changes is in [CHANGELOG.md](CHANGELOG.md).
 
 ---
 
